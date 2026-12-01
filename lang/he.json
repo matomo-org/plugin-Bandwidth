@@ -1,5 +1,14 @@
 {
     "Bandwidth": {
-        "Bandwidth": "רוחב פס"
+        "Bandwidth": "רוחב פס",
+        "ColumnAvgBandwidth": "רוחב פס ממוצע",
+        "ColumnHitsWithBandwidth": "פניות מתועדות עם רוחב פס",
+        "ColumnMaxBandwidth": "רוחב פס מרבי",
+        "ColumnMinBandwidth": "רוחב פס מזערי",
+        "ColumnSumBandwidth": "סכום רוחב הפס",
+        "ColumnTotalDownloadBandwidth": "בתים שהועברו בהורדות",
+        "ColumnTotalOverallBandwidth": "בתים שהועברו בסך הכול",
+        "ColumnTotalPageviewBandwidth": "בתים שהועברו בצפיות בדפים",
+        "SparklineTotalBandwidthDetails": "%s בתים הועברו בסך הכול"
     }
 }
