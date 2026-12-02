@@ -6,7 +6,9 @@
         "ColumnMaxBandwidth": "최대 대역폭",
         "ColumnMinBandwidth": "최소 대역폭",
         "ColumnSumBandwidth": "합계 대역폭",
+        "ColumnTotalDownloadBandwidth": "다운로드 전송 바이트 수",
         "ColumnTotalOverallBandwidth": "전체 전송된 바이트",
-        "ColumnTotalPageviewBandwidth": "바이트 전송된 페이지뷰"
+        "ColumnTotalPageviewBandwidth": "바이트 전송된 페이지뷰",
+        "SparklineTotalBandwidthDetails": "전체 전송량 %s바이트"
     }
 }
