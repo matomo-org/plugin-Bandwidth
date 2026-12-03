@@ -2,8 +2,13 @@
     "Bandwidth": {
         "Bandwidth": "Băng thông",
         "ColumnAvgBandwidth": "Băng thông trung bình",
-        "ColumnSumBandwidth": "Tổng băng thông",
+        "ColumnHitsWithBandwidth": "Lượt tương tác được ghi nhận kèm băng thông",
         "ColumnMaxBandwidth": "Băng thông tối đa",
-        "ColumnMinBandwidth": "Băng thông tối thiểu"
+        "ColumnMinBandwidth": "Băng thông tối thiểu",
+        "ColumnSumBandwidth": "Tổng băng thông",
+        "ColumnTotalDownloadBandwidth": "Số byte đã truyền cho lượt tải xuống",
+        "ColumnTotalOverallBandwidth": "Tổng số byte đã truyền",
+        "ColumnTotalPageviewBandwidth": "Số byte đã truyền cho lượt xem trang",
+        "SparklineTotalBandwidthDetails": "tổng cộng %s byte đã truyền"
     }
 }
