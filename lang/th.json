@@ -1,1 +1,14 @@
-{}
+{
+    "Bandwidth": {
+        "Bandwidth": "แบนด์วิดท์",
+        "ColumnAvgBandwidth": "ปริมาณข้อมูลที่ถ่ายโอนเฉลี่ย",
+        "ColumnHitsWithBandwidth": "การเข้าถึงที่บันทึกข้อมูลแบนด์วิดท์ไว้",
+        "ColumnMaxBandwidth": "ปริมาณข้อมูลที่ถ่ายโอนสูงสุด",
+        "ColumnMinBandwidth": "ปริมาณข้อมูลที่ถ่ายโอนต่ำสุด",
+        "ColumnSumBandwidth": "ปริมาณข้อมูลที่ถ่ายโอนรวม",
+        "ColumnTotalDownloadBandwidth": "ไบต์ที่ถ่ายโอนสำหรับการดาวน์โหลด",
+        "ColumnTotalOverallBandwidth": "ไบต์ที่ถ่ายโอนทั้งหมด",
+        "ColumnTotalPageviewBandwidth": "ไบต์ที่ถ่ายโอนสำหรับเพจวิว",
+        "SparklineTotalBandwidthDetails": "ถ่ายโอนทั้งหมด %s ไบต์"
+    }
+}
