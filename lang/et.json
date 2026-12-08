@@ -1,1 +1,14 @@
-{}
+{
+    "Bandwidth": {
+        "Bandwidth": "Andmemaht",
+        "ColumnAvgBandwidth": "Keskmine andmemaht",
+        "ColumnHitsWithBandwidth": "Registreeritud tabamused andmemahuga",
+        "ColumnMaxBandwidth": "Suurim andmemaht",
+        "ColumnMinBandwidth": "Väikseim andmemaht",
+        "ColumnSumBandwidth": "Andmemahu summa",
+        "ColumnTotalDownloadBandwidth": "Allalaadimistel edastatud baite",
+        "ColumnTotalOverallBandwidth": "Edastatud baite kokku",
+        "ColumnTotalPageviewBandwidth": "Lehevaatamistel edastatud baite",
+        "SparklineTotalBandwidthDetails": "Kokku edastatud %s baiti"
+    }
+}
