@@ -1,1 +1,14 @@
-{}
+{
+    "Bandwidth": {
+        "Bandwidth": "Perduotų duomenų kiekis",
+        "ColumnAvgBandwidth": "Vid. perduotų duomenų kiekis",
+        "ColumnHitsWithBandwidth": "Užregistruoti veiksmai su perduotų duomenų kiekiu",
+        "ColumnMaxBandwidth": "Didž. perduotų duomenų kiekis",
+        "ColumnMinBandwidth": "Maž. perduotų duomenų kiekis",
+        "ColumnSumBandwidth": "Perduotų duomenų kiekio suma",
+        "ColumnTotalDownloadBandwidth": "Per atsisiuntimus perduota baitų",
+        "ColumnTotalOverallBandwidth": "Iš viso perduota baitų",
+        "ColumnTotalPageviewBandwidth": "Per puslapių peržiūras perduota baitų",
+        "SparklineTotalBandwidthDetails": "Iš viso perduota baitų: %s"
+    }
+}

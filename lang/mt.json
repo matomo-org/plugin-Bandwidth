@@ -1,1 +1,14 @@
-{}
+{
+    "Bandwidth": {
+        "Bandwidth": "Wisa' tal-banda",
+        "ColumnAvgBandwidth": "Wisa' tal-Banda Medju",
+        "ColumnHitsWithBandwidth": "Hits irreġistrati b'wisa' tal-banda",
+        "ColumnMaxBandwidth": "Wisa' tal-Banda Massimu",
+        "ColumnMinBandwidth": "Wisa' tal-Banda Minimu",
+        "ColumnSumBandwidth": "Wisa' tal-Banda Totali",
+        "ColumnTotalDownloadBandwidth": "Bytes trasferiti għat-tniżżilat",
+        "ColumnTotalOverallBandwidth": "Bytes trasferiti b'kollox",
+        "ColumnTotalPageviewBandwidth": "Bytes trasferiti għall-vedute tal-paġni",
+        "SparklineTotalBandwidthDetails": "%s bytes trasferiti b'kollox"
+    }
+}
