@@ -1,5 +1,14 @@
 {
     "Bandwidth": {
-        "Bandwidth": "Šírka pásma"
+        "Bandwidth": "Šírka pásma",
+        "ColumnAvgBandwidth": "Priemerný objem prenesených údajov",
+        "ColumnHitsWithBandwidth": "Zaznamenané prístupy s údajom o objeme prenosu",
+        "ColumnMaxBandwidth": "Maximálny objem prenesených údajov",
+        "ColumnMinBandwidth": "Minimálny objem prenesených údajov",
+        "ColumnSumBandwidth": "Celkový objem prenesených údajov",
+        "ColumnTotalDownloadBandwidth": "Bajty prenesené pri sťahovaniach",
+        "ColumnTotalOverallBandwidth": "Celkový počet prenesených bajtov",
+        "ColumnTotalPageviewBandwidth": "Bajty prenesené pri zobrazeniach stránok",
+        "SparklineTotalBandwidthDetails": "Celkový počet prenesených bajtov: %s"
     }
 }
