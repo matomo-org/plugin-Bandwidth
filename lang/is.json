@@ -1,1 +1,14 @@
-{}
+{
+    "Bandwidth": {
+        "Bandwidth": "Bandbreidd",
+        "ColumnAvgBandwidth": "Meðalbandbreidd",
+        "ColumnHitsWithBandwidth": "Skráð samskipti með bandbreidd",
+        "ColumnMaxBandwidth": "Hámarksbandbreidd",
+        "ColumnMinBandwidth": "Lágmarksbandbreidd",
+        "ColumnSumBandwidth": "Heildarbandbreidd",
+        "ColumnTotalDownloadBandwidth": "Bæti flutt í niðurhölum",
+        "ColumnTotalOverallBandwidth": "Bæti flutt alls",
+        "ColumnTotalPageviewBandwidth": "Bæti flutt í síðuflettingum",
+        "SparklineTotalBandwidthDetails": "%s bæti flutt alls"
+    }
+}
