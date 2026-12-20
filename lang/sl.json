@@ -1,1 +1,14 @@
-{}
+{
+    "Bandwidth": {
+        "Bandwidth": "Prenos podatkov",
+        "ColumnAvgBandwidth": "Povprečni prenos podatkov",
+        "ColumnHitsWithBandwidth": "Zabeleženi zadetki s podatki o prenosu",
+        "ColumnMaxBandwidth": "Največji prenos podatkov",
+        "ColumnMinBandwidth": "Najmanjši prenos podatkov",
+        "ColumnSumBandwidth": "Skupni prenos podatkov",
+        "ColumnTotalDownloadBandwidth": "Preneseni bajti pri prenosih",
+        "ColumnTotalOverallBandwidth": "Skupno preneseni bajti",
+        "ColumnTotalPageviewBandwidth": "Preneseni bajti pri ogledih strani",
+        "SparklineTotalBandwidthDetails": "Skupno število prenesenih bajtov: %s"
+    }
+}
