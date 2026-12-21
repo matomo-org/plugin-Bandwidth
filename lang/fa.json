@@ -1,1 +1,14 @@
-{}
+{
+    "Bandwidth": {
+        "Bandwidth": "پهنای باند",
+        "ColumnAvgBandwidth": "میانگین پهنای باند",
+        "ColumnHitsWithBandwidth": "درخواست‌های ثبت‌شده با پهنای باند",
+        "ColumnMaxBandwidth": "حداکثر پهنای باند",
+        "ColumnMinBandwidth": "حداقل پهنای باند",
+        "ColumnSumBandwidth": "مجموع پهنای باند",
+        "ColumnTotalDownloadBandwidth": "بایت‌های منتقل‌شده برای دانلودها",
+        "ColumnTotalOverallBandwidth": "کل بایت‌های منتقل‌شده",
+        "ColumnTotalPageviewBandwidth": "بایت‌های منتقل‌شده برای بازدیدهای صفحه",
+        "SparklineTotalBandwidthDetails": "در مجموع %s بایت منتقل شده است"
+    }
+}
