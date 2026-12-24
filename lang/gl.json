@@ -1,7 +1,14 @@
 {
     "Bandwidth": {
         "Bandwidth": "Largo de banda",
+        "ColumnAvgBandwidth": "Largo de banda medio",
+        "ColumnHitsWithBandwidth": "Accións rexistradas con largo de banda",
         "ColumnMaxBandwidth": "Largo de banda máximo",
-        "ColumnMinBandwidth": "Largo de banda mínimo"
+        "ColumnMinBandwidth": "Largo de banda mínimo",
+        "ColumnSumBandwidth": "Suma do largo de banda",
+        "ColumnTotalDownloadBandwidth": "Bytes transferidos nas descargas",
+        "ColumnTotalOverallBandwidth": "Bytes transferidos en total",
+        "ColumnTotalPageviewBandwidth": "Bytes transferidos nas páxinas vistas",
+        "SparklineTotalBandwidthDetails": "%s bytes transferidos en total"
     }
 }
